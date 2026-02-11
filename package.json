@@ -1,0 +1,53 @@
+{
+  "name": "kintone-day-pilot-lite-sample-plugin",
+  "description": "kintoneのレコード一覧画面に DayPilot Lite を用いたリソーススケジューラーを表示するプラグイン",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node scripts/npm-start.js",
+    "upload": "cli-kintone plugin upload --input dist/plugin.zip --watch",
+    "develop": "npm run build:webpack -- --watch",
+    "keygen": "cli-kintone plugin keygen --output private.ppk",
+    "build:webpack": "webpack --mode production",
+    "build": "npm run build:webpack && cli-kintone plugin pack --private-key private.ppk --output dist/plugin.zip --input src/manifest.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "kintone",
+    "scheduler",
+    "resource",
+    "daypilot",
+    "react",
+    "plugin"
+  ],
+  "author": {
+    "name": "r3-yamauchi",
+    "url": "https://yamauchi.win"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@daypilot/daypilot-lite-react": "5.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@cybozu/eslint-config": "^25.0.0",
+    "@kintone/cli": "^1.18.0",
+    "@kintone/rest-api-client": "^5.5.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "css-loader": "^7.1.2",
+    "eslint": "^9.39.2",
+    "npm-run-all": "^4.1.5",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.7.2",
+    "vitest": "^4.0.18",
+    "webpack": "^5.97.1",
+    "webpack-cli": "^6.0.1"
+  }
+}

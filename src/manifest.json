@@ -1,0 +1,41 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "desktop": {
+    "js": [
+      "js/desktop.js"
+    ],
+    "css": [
+      "css/desktop.css"
+    ]
+  },
+  "mobile": {
+    "js": [],
+    "css": []
+  },
+  "icon": "image/icon.png",
+  "config": {
+    "html": "html/config.html",
+    "js": [
+      "js/config.js"
+    ],
+    "css": [
+      "css/51-modern-default.css",
+      "css/config.css"
+    ],
+    "required_params": ["resourceField", "eventNameField", "startDateTimeField", "endDateTimeField"]
+  },
+  "homepage_url": {
+    "ja": "https://yamauchi.win",
+    "en": "https://yamauchi.win"
+  },
+  "name": {
+    "ja": "リソーススケジューラー (DayPilot Lite)",
+    "en": "Resource Scheduler (DayPilot Lite)"
+  },
+  "description": {
+    "ja": "kintoneのレコード一覧画面に DayPilot Lite を用いたリソーススケジューラーを表示します",
+    "en": "Plugin to display a DayPilot Lite resource scheduler on kintone record list view"
+  }
+}
